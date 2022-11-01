@@ -12,7 +12,7 @@ Udało się:
 - zaktualizować system w RPi do Raspbian Bullseye (raspistill i raspivid zastąpione przez libcamera)
 
 Nie udało się:
-- stworzyć systemu wykrywania ruchu (z powodu próby naprawienia komunikacji),
+- stworzyć systemu wykrywania ruchu,
 
 
 # Uruchomienie RPi
