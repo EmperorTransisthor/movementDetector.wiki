@@ -8,13 +8,11 @@ Celem projektu było stworzenie systemu wykrywania ruchu/monitoringu na dużym t
 
 Udało się:
 - uruchomić RPi,
-- skomunikować je ze sobą używając programów napisanych w C,
-- uruchomić przykładowe skrypty z biblioteki pyLoRa w Pythonie (jednakże wiadomości się nie przesyłają),
+- skomunikować je ze sobą używając programów napisanych w C oraz Python,
 - zaktualizować system w RPi do Raspbian Bullseye (raspistill i raspivid zastąpione przez libcamera)
 
 Nie udało się:
 - stworzyć systemu wykrywania ruchu (z powodu próby naprawienia komunikacji),
-- przesyłać wiadomości z użyciem biblioteki pyLoRa
 
 
 # Uruchomienie RPi
