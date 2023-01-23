@@ -6,17 +6,17 @@ This is project which aims to create movement detector system using Raspberry Pi
 Such system would be useful in large area places, where WiFi is not available.
 
 ## How to use it
-Main folder contains pySX127x folder, where are rx_cont.py (receiver) and tx_beacon.py (transmiter) scripts. Test it by yourselves by starting both scripts simultaneously. It is recommended to setup environment (when launching project for the first time) via setup.sh script.
+ 
+### Motion detectors
 
-Other files:
+0. Enter the `lora_app` directory and run the setup script: `./setup.sh`
+1. Activate the virtual environment: `source ./venv/bin/activate`
+2. Run the Lora socket in the background (for example: `python3 lora_app/pySX127x/socket_transceiver.py &`)
+3. Start the motion detection script: `python3 lora_app/pySX127x/motion_detection.py`
 
-test.jpg - test image
+### Master receiver
+TODO
 
-Compressed.jpg - compressed test image
-
-compress_image.py - python script for compressing images
-
-example2.py - python script with example on how to compress images from compress_image.py
 ## Important websites
 https://wiki1.dragino.com/index.php?title=Lora/GPS_HAT
 https://pypi.org/project/pyLoRa/
