@@ -5,15 +5,14 @@ Udało się:
 - skomunikować je ze sobą używając programów napisanych w C oraz Python,
 - zaktualizować system w RPi do Raspbian Bullseye (raspistill i raspivid zastąpione przez libcamera),
 - kompresować zdjęcia do wysłania,
-
-Nie udało się:
 - stworzyć systemu wykrywania ruchu,
-- mimo wysyłania zdjęcia, nie da się go odebrać
+- wysłać zdjęcia przez WiFi, jeśli jest ono dostępne
+
 
 # RPi SSH connection
 ### Hostname
-`pi-iot.local`
+`lora-rx.local` or `lora-tx.local`
 ### Credentials
-Username: `pi-iot`
+Username: `pi`
 
 Password: `raspberry`
