@@ -2,10 +2,10 @@
 
 Udało się:
 - uruchomić RPi,
-- skomunikować je ze sobą używając programów napisanych w C oraz Python,
+- skomunikować je ze sobą używając programów napisanych w Pythonie,
 - zaktualizować system w RPi do Raspbian Bullseye (raspistill i raspivid zastąpione przez libcamera),
 - kompresować zdjęcia do wysłania,
-- stworzyć systemu wykrywania ruchu,
+- stworzyć system wykrywania ruchu,
 - wysłać zdjęcia przez WiFi, jeśli jest ono dostępne
 
 
