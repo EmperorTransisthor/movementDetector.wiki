@@ -5,6 +5,9 @@ This is project which aims to create movement detector system using Raspberry Pi
 
 Such system would be useful in large area places, where WiFi is not available.
 
+## GPS setup
+To use the GPS follow [this setup tutorial](https://wiki1.dragino.com/index.php/Getting_GPS_to_work_on_Raspberry_Pi_3_Model_B).
+
 ## How to use it
  
 ### Automated scripts
