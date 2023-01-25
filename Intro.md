@@ -7,15 +7,25 @@ Such system would be useful in large area places, where WiFi is not available.
 
 ## How to use it
  
-### Motion detectors
+### Automated scripts
+Run the `run_*` scripts in the main directory.
 
+#### Motion detector
+0. Run `setup.sh` - only once on initial setup, *in the lora_app directory*.
+1. Run `run_tx.sh`
+2. The web UI will be available at `http://<RPI_IP>:5000`
+
+#### Data receiver
+0. Run `setup.sh` - only once on initial setup, *in the lora_app directory*.
+1. Run `run_rx.sh`
+2. The web UI will be available at `http://<RPI_IP>:5000`
+
+### Manually - motion detectors:
 0. Enter the `lora_app` directory and run the setup script: `./setup.sh`
 1. Activate the virtual environment: `source ./venv/bin/activate`
 2. Run the Lora socket in the background (for example: `python3 lora_app/pySX127x/socket_transceiver.py &`)
-3. Start the motion detection script: `python3 lora_app/pySX127x/motion_detection.py`
+3. Start the motion detection script: `python3 lora_app/pySX127x/motion_detection.py`. If you use a GUI, you can show the camera output in a separate window by using this command: `V=1 python3 lora_app/pySX127x/motion_detection.py` - useful for debugging.
 
-### Master receiver
-TODO
 
 ## Important websites
 https://wiki1.dragino.com/index.php?title=Lora/GPS_HAT
