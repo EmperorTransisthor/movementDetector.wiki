@@ -8,6 +8,8 @@ Udało się:
 - stworzyć system wykrywania ruchu,
 - wysłać zdjęcia przez WiFi, jeśli jest ono dostępne
 
+Nie udało się:
+- zaprezentować w webowym UI danych odebranych przez Lorę
 
 # RPi SSH connection
 ### Hostname
